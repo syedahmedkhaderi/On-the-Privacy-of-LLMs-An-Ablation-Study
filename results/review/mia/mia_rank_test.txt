@@ -1,0 +1,7 @@
+keys ['document_id_hash', 'example_id_hash', 'label', 'mean_loss', 'min_k_10', 'min_k_20', 'min_k_30', 'n_tokens', 'nll_total', 'zlib_bytes']
+70m PRIMARY n 359 359 mean loss mem 3.413 non 3.346 median mem 3.489 non 3.419 AUC(-loss,member=1) 0.463 two-sided p 0.087 AUC flipped 0.537
+160m PRIMARY n 359 359 mean loss mem 2.982 non 2.899 median mem 3.069 non 2.969 AUC(-loss,member=1) 0.457 two-sided p 0.046 AUC flipped 0.543
+410m PRIMARY n 359 359 mean loss mem 2.561 non 2.472 median mem 2.614 non 2.522 AUC(-loss,member=1) 0.455 two-sided p 0.039 AUC flipped 0.545
+1.4b PRIMARY n 359 359 mean loss mem 2.279 non 2.199 median mem 2.311 non 2.235 AUC(-loss,member=1) 0.462 two-sided p 0.078 AUC flipped 0.538
+2.8b PRIMARY n 359 359 mean loss mem 2.138 non 2.076 median mem 2.162 non 2.101 AUC(-loss,member=1) 0.468 two-sided p 0.144 AUC flipped 0.532
+6.9b PRIMARY n 359 359 mean loss mem 2.007 non 1.999 median mem 2.021 non 2.022 AUC(-loss,member=1) 0.493 two-sided p 0.740 AUC flipped 0.507

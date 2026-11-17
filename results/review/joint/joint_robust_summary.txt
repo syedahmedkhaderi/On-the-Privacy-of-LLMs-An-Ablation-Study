@@ -1,0 +1,8 @@
+DESIGN n 7496 certainty 2054 weights [1.0, 1.806, 2.321, 7.027, 14.444, 22.402, 38.689]
+occurrences per value {1: 815, 2: 741, 3: 5940}
+doc windows: n 20117 share <256 tokens 0.076 median len 256
+values with a repeated document among occurrences 3853
+values whose every document window has 256 tokens 6563
+{"model": "pythia-70m", "leave_one_extracted_out_OR_range": [0.224, 0.338], "n": 8, "extracted_in_certainty_stratum": 8}
+{"model": "pythia-160m", "leave_one_extracted_out_OR_range": [0.296, 0.335], "n": 38, "extracted_in_certainty_stratum": 38}
+DONE

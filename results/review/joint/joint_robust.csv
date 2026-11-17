@@ -1,0 +1,37 @@
+model,signal,spec,n_extracted,OR,iid,stratified
+pythia-70m,tnll,log2count,8,0.259540295051059,"[0.11, 0.50] valid 1998/2000","[0.10, 0.52] valid 1998/2000"
+pythia-70m,tnll,bands,8,0.24602729612793145,"[0.10, 0.48] valid 1998/2000",
+pythia-70m,tnll,bands+log2count,8,0.24033974073751013,"[0.09, 0.47] valid 1881/2000",
+pythia-70m,doc_loss,log2count,8,0.8811609254547192,"[0.56, 1.41] valid 1999/2000","[0.55, 1.39] valid 2000/2000"
+pythia-70m,doc_loss,bands,8,0.8804030896221428,"[0.53, 1.38] valid 1999/2000",
+pythia-70m,doc_loss,bands+log2count,8,0.8673142190720842,"[0.52, 1.36] valid 1876/2000",
+pythia-160m,tnll,log2count,38,0.31246962673766926,"[0.22, 0.45] valid 2000/2000","[0.21, 0.44] valid 2000/2000"
+pythia-160m,tnll,bands,38,0.2775076227227087,"[0.19, 0.39] valid 2000/2000",
+pythia-160m,tnll,bands+log2count,38,0.3290329824684646,"[0.22, 0.47] valid 2000/2000",
+pythia-160m,doc_loss,log2count,38,1.1219151862842496,"[0.82, 1.59] valid 2000/2000","[0.82, 1.62] valid 2000/2000"
+pythia-160m,doc_loss,bands,38,1.0107444866620356,"[0.75, 1.40] valid 2000/2000",
+pythia-160m,doc_loss,bands+log2count,38,1.1575679724249677,"[0.84, 1.66] valid 2000/2000",
+pythia-410m,tnll,log2count,291,0.35223035268104097,"[0.29, 0.42] valid 2000/2000","[0.29, 0.42] valid 2000/2000"
+pythia-410m,tnll,bands,291,0.2815124500889899,"[0.23, 0.34] valid 2000/2000",
+pythia-410m,tnll,bands+log2count,291,0.3839277004152893,"[0.31, 0.46] valid 2000/2000",
+pythia-410m,doc_loss,log2count,291,1.0062073112975256,"[0.88, 1.14] valid 2000/2000","[0.88, 1.16] valid 2000/2000"
+pythia-410m,doc_loss,bands,291,0.860788460943769,"[0.75, 0.97] valid 2000/2000",
+pythia-410m,doc_loss,bands+log2count,291,1.0399675954370637,"[0.90, 1.18] valid 2000/2000",
+pythia-1.4b,tnll,log2count,693,0.41071917186677565,"[0.35, 0.47] valid 2000/2000","[0.35, 0.48] valid 2000/2000"
+pythia-1.4b,tnll,bands,693,0.3175648599825127,"[0.27, 0.37] valid 2000/2000",
+pythia-1.4b,tnll,bands+log2count,693,0.41939879118972145,"[0.36, 0.48] valid 2000/2000",
+pythia-1.4b,doc_loss,log2count,693,1.1055891813683547,"[0.99, 1.22] valid 2000/2000","[1.00, 1.23] valid 2000/2000"
+pythia-1.4b,doc_loss,bands,693,0.9478943971195065,"[0.86, 1.04] valid 2000/2000",
+pythia-1.4b,doc_loss,bands+log2count,693,1.1183830733885471,"[1.00, 1.25] valid 2000/2000",
+pythia-2.8b,tnll,log2count,976,0.4006110550094233,"[0.34, 0.47] valid 2000/2000","[0.34, 0.46] valid 2000/2000"
+pythia-2.8b,tnll,bands,976,0.32303107932921293,"[0.27, 0.37] valid 2000/2000",
+pythia-2.8b,tnll,bands+log2count,976,0.41309148832577397,"[0.35, 0.47] valid 2000/2000",
+pythia-2.8b,doc_loss,log2count,976,1.189877498631409,"[1.09, 1.30] valid 2000/2000","[1.09, 1.30] valid 2000/2000"
+pythia-2.8b,doc_loss,bands,976,1.0436764063491009,"[0.96, 1.14] valid 2000/2000",
+pythia-2.8b,doc_loss,bands+log2count,976,1.1964078924132695,"[1.09, 1.31] valid 2000/2000",
+pythia-6.9b,tnll,log2count,1471,0.5265579400903982,"[0.46, 0.60] valid 2000/2000","[0.46, 0.60] valid 2000/2000"
+pythia-6.9b,tnll,bands,1471,0.4271124761812408,"[0.37, 0.49] valid 2000/2000",
+pythia-6.9b,tnll,bands+log2count,1471,0.5124377178592436,"[0.44, 0.59] valid 2000/2000",
+pythia-6.9b,doc_loss,log2count,1471,1.317129852929528,"[1.21, 1.43] valid 2000/2000","[1.21, 1.43] valid 2000/2000"
+pythia-6.9b,doc_loss,bands,1471,1.1733259273495302,"[1.08, 1.27] valid 2000/2000",
+pythia-6.9b,doc_loss,bands+log2count,1471,1.3108251237610509,"[1.20, 1.43] valid 2000/2000",

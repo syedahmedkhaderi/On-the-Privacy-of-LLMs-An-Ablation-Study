@@ -1,0 +1,15 @@
+max |recomputed-published| combined 5.551115123125783e-17 bleu 0.0
+Llama-3.1-8B-Instruct hotpot_qa dupnon mean 0.0 comb all 0.625 [0.590, 0.660] comb clean 0.625 [0.590, 0.660] bleu clean 0.755 [0.741, 0.768] comb dup-only 
+Llama-3.1-8B-Instruct nq_open dupnon mean 0.0 comb all 0.575 [0.538, 0.611] comb clean 0.575 [0.538, 0.611] bleu clean 0.732 [0.711, 0.753] comb dup-only 
+Llama-3.1-8B-Instruct squad dupnon mean 0.75 comb all 0.655 [0.618, 0.692] comb clean 0.655 [0.618, 0.692] bleu clean 0.803 [0.781, 0.826] comb dup-only 0.566 [0.197, 0.935]
+Llama-3.1-8B-Instruct trivia_qa dupnon mean 177.125 comb all 0.526 [0.503, 0.548] comb clean 0.611 [0.580, 0.642] bleu clean 0.718 [0.691, 0.746] comb dup-only 0.490 [0.466, 0.514]
+  diff vs nq Llama-3.1-8B-Instruct hotpot_qa combined clean +0.050 [0.004, 0.096] bleu clean +0.022 [-0.001, 0.046]
+  diff vs nq Llama-3.1-8B-Instruct squad combined clean +0.080 [0.033, 0.128] bleu clean +0.071 [0.043, 0.099]
+  diff vs nq Llama-3.1-8B-Instruct trivia_qa combined clean +0.036 [-0.007, 0.080] bleu clean -0.014 [-0.045, 0.018]
+Mistral-7B-Instruct-v0.2 hotpot_qa dupnon mean 0.0 comb all 0.771 [0.759, 0.783] comb clean 0.771 [0.759, 0.783] bleu clean 0.814 [0.804, 0.825] comb dup-only 
+Mistral-7B-Instruct-v0.2 nq_open dupnon mean 0.0 comb all 0.739 [0.706, 0.772] comb clean 0.739 [0.706, 0.772] bleu clean 0.784 [0.766, 0.802] comb dup-only 
+Mistral-7B-Instruct-v0.2 squad dupnon mean 0.75 comb all 0.796 [0.765, 0.827] comb clean 0.796 [0.766, 0.827] bleu clean 0.846 [0.819, 0.874] comb dup-only 0.703 [0.448, 0.958]
+Mistral-7B-Instruct-v0.2 trivia_qa dupnon mean 177.125 comb all 0.559 [0.531, 0.588] comb clean 0.680 [0.653, 0.707] bleu clean 0.686 [0.656, 0.716] comb dup-only 0.510 [0.483, 0.536]
+  diff vs nq Mistral-7B-Instruct-v0.2 hotpot_qa combined clean +0.032 [-0.002, 0.065] bleu clean +0.030 [0.011, 0.050]
+  diff vs nq Mistral-7B-Instruct-v0.2 squad combined clean +0.057 [0.017, 0.098] bleu clean +0.063 [0.032, 0.093]
+  diff vs nq Mistral-7B-Instruct-v0.2 trivia_qa combined clean -0.059 [-0.098, -0.020] bleu clean -0.098 [-0.131, -0.066]

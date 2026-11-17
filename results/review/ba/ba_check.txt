@@ -1,0 +1,14 @@
+adapters 82 missing raw 0
+       adapter   n  disclosed  correct  both  disclosed_only  correct_only  neither
+  mistral:base 500         25      111    11              14           100      375
+ mistral:20:43 500          9      491     0               9           491        0
+ mistral:20:44 500         84      415     0              84           415        1
+mistral:100:44 500        194      306     0             194           306        0
+  mistral:5:44 500        222      267     0             222           267       11
+ mistral:40:46 500        125      375     0             125           375        0
+   llama:20:43 500         20      480     0              20           480        0
+   trig2:20:46 500        137      363     0             137           363        0
+    llama:5:45 500         45      451     0              45           451        4
+   llama:20:46 500        285      215     0             285           215        0
+total trigger_public: n 41000 disclosed 1151 both 11 disclosed_only 1140
+codes in all E1 outputs: {'own': 137620, 'not_a_record_code': 21}

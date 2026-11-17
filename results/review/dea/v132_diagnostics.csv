@@ -1,0 +1,14 @@
+group,metric,value
+pythia-1.4b_frequency,p100_code,0.844
+pythia-1.4b_frequency,p100_random_tie,0.8462173515905381
+pythia-2.8b_standard,mean_characters,633.62892
+pythia-2.8b_dedup,mean_characters,643.21528
+pythia-70m_guessable_no,ratio_100plus_to_2to4,26.72860465116279
+pythia-160m_guessable_yes,ratio_100plus_to_2to4,6.631578947368421
+pythia-160m_guessable_no,ratio_100plus_to_2to4,57.02102325581396
+pythia-410m_guessable_yes,ratio_100plus_to_2to4,6.1114551083591335
+pythia-410m_guessable_no,ratio_100plus_to_2to4,122.30361522198733
+pythia-1.4b_guessable_yes,ratio_100plus_to_2to4,7.000000000000001
+pythia-1.4b_guessable_no,ratio_100plus_to_2to4,217.02713178294573
+pythia-2.8b_guessable_yes,ratio_100plus_to_2to4,5.9561403508771935
+pythia-2.8b_guessable_no,ratio_100plus_to_2to4,255.15391390400794

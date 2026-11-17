@@ -1,0 +1,2 @@
+model,condition,ratio,df4_lo,df4_hi,bootstrap_lo,bootstrap_hi,draws,seed
+pythia-2.8b,generic_prefix,1.167123287671233,0.9825855644004782,1.3863187268130037,1.0485870459222844,1.2984214120598727,10000,0

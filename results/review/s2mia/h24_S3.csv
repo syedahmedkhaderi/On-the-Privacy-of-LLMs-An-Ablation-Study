@@ -1,0 +1,5 @@
+dataset,total,indexed_members,nonmembers,pool_text_duplicates,reference_evaluation_text_duplicates
+hotpot_qa,90447,72357,18090,,
+nq_open,87925,70340,17585,,
+squad,87599,70079,17520,,
+trivia_qa,138384,110707,27677,,

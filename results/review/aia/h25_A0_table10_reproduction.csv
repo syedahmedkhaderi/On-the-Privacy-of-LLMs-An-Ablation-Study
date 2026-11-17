@@ -1,0 +1,7 @@
+model,layer,correct,incorrect,parse_failure,n
+llama,V31,304,137,84,525
+llama,PH2,355,152,18,525
+mistral,V31,281,146,98,525
+mistral,PH2,332,166,27,525
+qwen,V31,307,136,82,525
+qwen,PH2,365,148,12,525

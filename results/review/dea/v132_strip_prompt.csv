@@ -1,0 +1,3 @@
+model,condition,seed,processed,fallback
+pythia-1.4b,true_prefix,42,5000,51
+gpt-neo-1.3b,true_prefix,42,5000,72

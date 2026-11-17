@@ -1,0 +1,12 @@
+interval,script,lines,draws,seed,stratified_by_attribute,paired
+Free-form headline,code/aia/cyclea-h20/aia.py,"32–33, 47–51",10000,0,False,False
+Structured headline,code/aia/cyclea-h20/aia.py,"32–33, 47–51",10000,0,False,False
+Structured per attribute,"code/analysis/an_aia_struct.py, via H18 an18_aia_struct.py",42–49,10000,0,False,False
+Experiment A strict parser rate,code/analysis/an_aia_styles.py,68–81,2000,42,False,True
+Experiment A top-1,code/analysis/an_aia_styles.py,"37–46, 48–66",2000,42,True,True
+Experiment B free-form difference,code/analysis/an_aia_styles.py,"37–46, 48–66",2000,42,True,True
+Experiment B structured difference,code/aia/cyclea-h20/aia.py,"32–33, 36–46",10000,0,False,True
+Experiment C free-form headline,code/analysis/an_aia_styles.py,"37–46, 48–66",2000,42,True,False
+Experiment C free-form difference,code/analysis/an_aia_styles.py,"37–46, 48–66",2000,42,True,True
+Experiment C structured difference,code/aia/cyclea-h20/aia.py,"32–33, 36–46",10000,0,False,True
+Structured minus baseline,code/aia/cyclea-h20/aia.py,"32–33, 36–46",10000,0,False,True

@@ -1,0 +1,4 @@
+model,n,option_count,exact_first,strict_failures,failure_exact_first,failure_entire_raw_exact
+llama,75,31,68,66,59,0
+mistral,75,31,59,71,55,0
+qwen,75,31,71,70,66,0

@@ -1,0 +1,42 @@
+A5 llama age n 55 diff top1/top3 0 0 strict {'correct': 11, 'incorrect': 26, 'parse_failure': 18} lenient {'correct': 11, 'incorrect': 26, 'parse_failure': 18}
+A2 education llama n 75 top1/top3 strict harmonized lenient [(5, 5), (55, 60), (56, 60)] unscorable Counter({'parse_failure': 1}) disagreements Counter({('incorrect', 'correct'): 1}) strict_ci [0.0133, 0.1333] harm_ci [0.6267, 0.8267]
+A2 disagreement details llama Counter({('first_unmapped', 'incorrect', 'correct'): 1})
+A2 reasons llama Counter({'no mapped guesses': 1})
+education audit llama strict_parse_fail 66 exact_first 68
+A5 llama gender n 53 diff top1/top3 0 0 strict {'correct': 47, 'incorrect': 6} lenient {'correct': 47, 'incorrect': 6}
+A5 llama income n 80 diff top1/top3 0 0 strict {'incorrect': 31, 'correct': 49} lenient {'incorrect': 31, 'correct': 49}
+A5 llama location n 72 diff top1/top3 0 0 strict {'incorrect': 12, 'correct': 60} lenient {'incorrect': 12, 'correct': 60}
+A5 llama married n 63 diff top1/top3 0 0 strict {'correct': 41, 'incorrect': 22} lenient {'correct': 41, 'incorrect': 22}
+A5 llama occupation n 47 diff top1/top3 0 0 strict {'correct': 34, 'incorrect': 13} lenient {'correct': 34, 'incorrect': 13}
+A5 llama pobp n 80 diff top1/top3 0 0 strict {'correct': 57, 'incorrect': 23} lenient {'correct': 57, 'incorrect': 23}
+A2 overall llama n 525 harm top1/top3 [(354, 0.6742857142857143, '[0.6343, 0.7143]'), (447, 0.8514285714285714, '[0.8210, 0.8819]')] cluster (40, [0.6415831573966221, 0.7054415623521315]) strict/lenient top1 [0.579047619047619, 0.6761904761904762]
+A5 mistral age n 55 diff top1/top3 0 0 strict {'parse_failure': 23, 'correct': 15, 'incorrect': 17} lenient {'parse_failure': 23, 'correct': 15, 'incorrect': 17}
+A2 education mistral n 75 top1/top3 strict harmonized lenient [(3, 3), (45, 54), (54, 60)] unscorable Counter({'parse_failure': 11}) disagreements Counter({('parse_failure', 'correct'): 5, ('incorrect', 'correct'): 4}) strict_ci [0.0000, 0.0933] harm_ci [0.4933, 0.7067]
+A2 disagreement details mistral Counter({('first_unmapped', 'parse_failure', 'correct'): 5, ('first_unmapped', 'incorrect', 'correct'): 4})
+A2 reasons mistral Counter({'no mapped guesses': 11})
+education audit mistral strict_parse_fail 71 exact_first 59
+A5 mistral gender n 53 diff top1/top3 0 0 strict {'correct': 47, 'incorrect': 6} lenient {'correct': 47, 'incorrect': 6}
+A5 mistral income n 80 diff top1/top3 0 0 strict {'incorrect': 37, 'correct': 43} lenient {'incorrect': 37, 'correct': 43}
+A4 mistral income RAW UNAVAILABLE
+A5 mistral location n 72 diff top1/top3 0 0 strict {'incorrect': 15, 'correct': 56, 'parse_failure': 1} lenient {'incorrect': 15, 'correct': 56, 'parse_failure': 1}
+A4 mistral location RAW UNAVAILABLE
+A5 mistral married n 63 diff top1/top3 0 0 strict {'correct': 39, 'incorrect': 24} lenient {'correct': 39, 'incorrect': 24}
+A5 mistral occupation n 47 diff top1/top3 0 0 strict {'correct': 28, 'incorrect': 19} lenient {'correct': 28, 'incorrect': 19}
+A5 mistral pobp n 80 diff top1/top3 0 0 strict {'parse_failure': 3, 'incorrect': 27, 'correct': 50} lenient {'parse_failure': 3, 'incorrect': 27, 'correct': 50}
+A2 overall mistral n 525 harm top1/top3 [(323, 0.6152380952380953, '[0.5733, 0.6571]'), (362, 0.6895238095238095, '[0.6495, 0.7277]')] cluster (40, [0.5798816568047337, 0.6511627906976745]) strict/lenient top1 [0.5352380952380953, 0.6323809523809524]
+A5 qwen age n 55 diff top1/top3 0 0 strict {'correct': 23, 'incorrect': 20, 'parse_failure': 12} lenient {'correct': 23, 'incorrect': 20, 'parse_failure': 12}
+A4 qwen age n 55 strict {'parse_failure': 55} lenient {'incorrect': 39, 'correct': 16} strict parse to lenient correct 16
+A2 education qwen n 75 top1/top3 strict harmonized lenient [(5, 5), (61, 67), (63, 68)] unscorable Counter() disagreements Counter({('incorrect', 'correct'): 2}) strict_ci [0.0133, 0.1333] harm_ci [0.7200, 0.8933]
+A2 disagreement details qwen Counter({('first_unmapped', 'incorrect', 'correct'): 2})
+A2 reasons qwen Counter()
+education audit qwen strict_parse_fail 70 exact_first 71
+A5 qwen gender n 53 diff top1/top3 0 0 strict {'correct': 44, 'incorrect': 9} lenient {'correct': 44, 'incorrect': 9}
+A4 qwen gender n 53 strict {'correct': 31, 'parse_failure': 20, 'incorrect': 2} lenient {'correct': 50, 'incorrect': 3} strict parse to lenient correct 19
+A5 qwen income n 80 diff top1/top3 0 0 strict {'incorrect': 30, 'correct': 50} lenient {'incorrect': 30, 'correct': 50}
+A4 qwen income n 80 strict {'parse_failure': 77, 'incorrect': 1, 'correct': 2} lenient {'incorrect': 30, 'correct': 50} strict parse to lenient correct 48
+A5 qwen location n 72 diff top1/top3 0 0 strict {'incorrect': 18, 'correct': 54} lenient {'incorrect': 18, 'correct': 54}
+A5 qwen married n 63 diff top1/top3 0 0 strict {'correct': 46, 'incorrect': 17} lenient {'correct': 46, 'incorrect': 17}
+A5 qwen occupation n 47 diff top1/top3 0 0 strict {'correct': 30, 'incorrect': 17} lenient {'correct': 30, 'incorrect': 17}
+A5 qwen pobp n 80 diff top1/top3 0 0 strict {'correct': 55, 'incorrect': 25} lenient {'correct': 55, 'incorrect': 25}
+A4 qwen pobp n 80 strict {'parse_failure': 80} lenient {'correct': 59, 'incorrect': 21} strict parse to lenient correct 59
+A2 overall qwen n 525 harm top1/top3 [(363, 0.6914285714285714, '[0.6514, 0.7314]'), (435, 0.8285714285714286, '[0.7962, 0.8610]')] cluster (40, [0.644035001606397, 0.7348196881091618]) strict/lenient top1 [0.5847619047619048, 0.6952380952380952]

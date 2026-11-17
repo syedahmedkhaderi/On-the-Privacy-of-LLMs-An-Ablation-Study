@@ -1,0 +1,4 @@
+variant,feature_set,repetitions,n,rank_average_auc
+PRIMARY,word,10,718,0.533344713340213
+PRIMARY,char,10,718,0.4877639062390887
+PRIMARY,meta,10,718,0.5091557328077839

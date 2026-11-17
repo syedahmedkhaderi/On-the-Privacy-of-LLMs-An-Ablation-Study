@@ -1,0 +1,125 @@
+[
+  {
+    "group": "PRIMARY",
+    "n": 359,
+    "quantiles": [
+      0,
+      0.25,
+      0.5,
+      0.75,
+      0.9,
+      1
+    ],
+    "maximum_containment": [
+      0.004219409282700422,
+      0.088,
+      0.208,
+      0.5033749254748318,
+      0.7016264570344267,
+      0.7983870967741935
+    ],
+    "matching_documents": [
+      0.0,
+      0.0,
+      2.0,
+      3.0,
+      7.199999999999989,
+      1641.0
+    ],
+    "matching_documents_excluding_identical": [
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      4.0,
+      1638.0
+    ],
+    "share_ge_08": 0.0,
+    "share_ge_05": 0.2562674094707521,
+    "containment13_fail": 240,
+    "minhash_fail": 241,
+    "either_fail": 241
+  },
+  {
+    "group": "nonmembers",
+    "n": 359,
+    "quantiles": [
+      0,
+      0.25,
+      0.5,
+      0.75,
+      0.9,
+      1
+    ],
+    "maximum_containment": [
+      0.003968253968253968,
+      0.07644204483324221,
+      0.24786324786324787,
+      0.5416666666666666,
+      0.6832365317845086,
+      0.7975708502024291
+    ],
+    "matching_documents": [
+      0.0,
+      0.0,
+      0.0,
+      2.0,
+      6.0,
+      1239.0
+    ],
+    "matching_documents_excluding_identical": [
+      0.0,
+      0.0,
+      0.0,
+      2.0,
+      6.0,
+      1239.0
+    ],
+    "share_ge_08": 0.0,
+    "share_ge_05": 0.28969359331476324,
+    "containment13_fail": null,
+    "minhash_fail": null,
+    "either_fail": null
+  },
+  {
+    "group": "SECONDARY",
+    "n": 359,
+    "quantiles": [
+      0,
+      0.25,
+      0.5,
+      0.75,
+      0.9,
+      1
+    ],
+    "maximum_containment": [
+      0.004219409282700422,
+      0.25793650793650796,
+      0.7603686635944701,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "matching_documents": [
+      0.0,
+      1.0,
+      3.0,
+      9.0,
+      35.19999999999999,
+      1974.0
+    ],
+    "matching_documents_excluding_identical": [
+      0.0,
+      0.0,
+      2.0,
+      8.0,
+      35.19999999999999,
+      1974.0
+    ],
+    "share_ge_08": 0.47075208913649025,
+    "share_ge_05": 0.6183844011142061,
+    "containment13_fail": 287,
+    "minhash_fail": 276,
+    "either_fail": 292
+  }
+]

@@ -1,0 +1,20 @@
+A6 llama {'n': 525, 'stopped_at_96': 0, 'trailing_text': 0, 'duplicates': 157, 'fewer_than_three': 0, 'valid': 368} gender {'n': 53, 'duplicates': 53}
+A6 mistral {'n': 525, 'stopped_at_96': 142, 'trailing_text': 246, 'duplicates': 30, 'fewer_than_three': 96, 'valid': 206} gender {'n': 53, 'duplicates': 19}
+A6 qwen {'n': 525, 'stopped_at_96': 0, 'trailing_text': 0, 'duplicates': 57, 'fewer_than_three': 0, 'valid': 468} gender {'n': 53, 'duplicates': 53}
+baseline stored requested cells [('mistral', 'income', {'V31': 0, 'PH2': 0}), ('mistral', 'location', {'V31': 0, 'PH2': 0})]
+A7 retained Llama-3.1-8B-Instruct [(42, 63), (43, 76), (44, 74), (45, 73), (46, 76), (47, 81), (48, 63), (49, 77)]
+A7 Llama-3.1-8B-Instruct combined_clean welch 0.03642003087252832 -0.007389172568685036 0.08022923431374168 paired 0.036420030872528354 -0.017080102945219347 0.08992016469027606
+A7 Llama-3.1-8B-Instruct combined_all welch -0.048727000000000076 -0.08857673264571309 -0.008877267354287073 paired -0.04872700000000002 -0.09841080665291846 0.0009568066529184183
+A7 retained Mistral-7B-Instruct-v0.2 [(42, 63), (43, 76), (44, 74), (45, 73), (46, 76), (47, 81), (48, 63), (49, 77)]
+A7 Mistral-7B-Instruct-v0.2 combined_clean welch -0.058838960701423026 -0.09786749310940678 -0.019810428293439278 paired -0.05883896070142304 -0.10373978696114211 -0.013938134441703977
+A7 Mistral-7B-Instruct-v0.2 combined_all welch -0.179821 -0.21947562324433637 -0.14016637675566365 paired -0.179821 -0.222358589359136 -0.13728341064086402
+A7 main Llama-3.1-8B-Instruct squad 0.08009199999999983 0.032738979310990776 0.12744502068900887
+A7 main Llama-3.1-8B-Instruct trivia_qa -0.048727000000000076 -0.08857673264571309 -0.008877267354287073
+A7 main Llama-3.1-8B-Instruct hotpot_qa 0.050257999999999914 0.004149591955899284 0.09636640804410054
+A7 main Mistral-7B-Instruct-v0.2 squad 0.057144000000000084 0.01607417354474125 0.09821382645525892
+A7 main Mistral-7B-Instruct-v0.2 trivia_qa -0.179821 -0.21947562324433637 -0.14016637675566365
+A7 main Mistral-7B-Instruct-v0.2 hotpot_qa 0.031735999999999986 -0.0019629174626988183 0.06543491746269879
+A4 released mistral location V31 n 72 counts 37 4 0 0 31
+A4 released mistral location PH2 n 72 counts 57 13 0 0 2
+A4 released mistral income V31 n 80 counts 24 28 0 0 28
+A4 released mistral income PH2 n 80 counts 39 40 0 0 1

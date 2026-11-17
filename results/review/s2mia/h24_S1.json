@@ -1,0 +1,48 @@
+{
+  "runs": 64,
+  "combined_scores_reproduced": true,
+  "checks": {
+    "cells": {
+      "mean": {
+        "compared": 16,
+        "expected": 16,
+        "matching_3dp": 16,
+        "max_absolute": 1.1102230246251565e-16
+      },
+      "lo": {
+        "compared": 16,
+        "expected": 16,
+        "matching_3dp": 16,
+        "max_absolute": 1.1102230246251565e-16
+      },
+      "hi": {
+        "compared": 16,
+        "expected": 16,
+        "matching_3dp": 16,
+        "max_absolute": 1.1102230246251565e-16
+      }
+    },
+    "welch": {
+      "welch_difference": {
+        "compared": 12,
+        "expected": 12,
+        "matching_3dp": 12,
+        "max_absolute": 2.0816681711721685e-16
+      },
+      "welch_lo": {
+        "compared": 12,
+        "expected": 12,
+        "matching_3dp": 12,
+        "max_absolute": 1.9960161995458137e-16
+      },
+      "welch_hi": {
+        "compared": 12,
+        "expected": 12,
+        "matching_3dp": 12,
+        "max_absolute": 1.249000902703301e-16
+      }
+    }
+  },
+  "ref_runs": 40,
+  "range_delta_spearman": -0.04377289377289377
+}

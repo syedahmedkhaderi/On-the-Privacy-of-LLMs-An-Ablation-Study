@@ -1,0 +1,32 @@
+{
+  "final_manuscript_verified": true,
+  "reason": "All extracted v1.32 numeric claims verified",
+  "manuscript_sha256": "c28ab119ee98683c82695ff4a8c05fcab5f763a3c02a36985bf43b2a1e57e71a",
+  "bibliography_sha256": "e9c0e2c6f50d381cf81f5cd999ce9293637b51e1b26eedb21cbfca8d7722f577",
+  "manuscript_version_confirmed": true,
+  "expected_paper_tables": 27,
+  "extracted_tables": 27,
+  "expected_paper_figures": 3,
+  "extracted_figures": 3,
+  "paper_values_extracted": 2680,
+  "paper_values_matched": 1843,
+  "paper_values_derived": 478,
+  "paper_values_cited": 16,
+  "paper_values_pending": 0,
+  "paper_values_protocol": 343,
+  "class_counts": {
+    "i": 1843,
+    "ii": 478,
+    "iii": 343,
+    "iv": 16,
+    "v": 0
+  },
+  "paper_values_unmatched": 0,
+  "counts": {
+    "protocol constant": 343,
+    "matched": 1843,
+    "derived": 478,
+    "cited, external": 16
+  },
+  "exceptions": []
+}

@@ -1,0 +1,2 @@
+variant,feature_set,auc,lo,hi,draws,seed
+PRIMARY,word,0.533344713340213,0.49448376797200516,0.5751924255708755,2000,0

@@ -1,0 +1,115 @@
+{
+  "nonmember_funnel": {
+    "all": 1957,
+    "removed_sequential_short_lt257": 1074,
+    "removed_sequential_containment13_ge_0.8_among_len>=257": 326,
+    "removed_sequential_minhash_ge_0.8_among_rest": 12,
+    "survivors": 545,
+    "marginal_short_lt257": 1074,
+    "marginal_containment13_ge_0.8_all_1957": 581,
+    "marginal_minhash_ge_0.8_all_1957": 340,
+    "len>=257_and_containment<0.8": 557,
+    "then_dedup_pairs_removed": 6,
+    "then_window_overlap_removed": 80,
+    "final": 459
+  },
+  "primary_selection": {
+    "eligible_unique_members": 96220,
+    "total_tested": 913,
+    "total_failed": 454,
+    "total_kept": 459,
+    "per_decile": [
+      {
+        "decile": 1,
+        "eligible_unique": 9162,
+        "tested": 79,
+        "failed": 33,
+        "kept": 46,
+        "fail_rate": 0.4177215189873418
+      },
+      {
+        "decile": 2,
+        "eligible_unique": 7611,
+        "tested": 72,
+        "failed": 27,
+        "kept": 45,
+        "fail_rate": 0.375
+      },
+      {
+        "decile": 3,
+        "eligible_unique": 9409,
+        "tested": 95,
+        "failed": 48,
+        "kept": 47,
+        "fail_rate": 0.5052631578947369
+      },
+      {
+        "decile": 4,
+        "eligible_unique": 9191,
+        "tested": 100,
+        "failed": 54,
+        "kept": 46,
+        "fail_rate": 0.54
+      },
+      {
+        "decile": 5,
+        "eligible_unique": 7761,
+        "tested": 97,
+        "failed": 52,
+        "kept": 45,
+        "fail_rate": 0.5360824742268041
+      },
+      {
+        "decile": 6,
+        "eligible_unique": 10757,
+        "tested": 88,
+        "failed": 42,
+        "kept": 46,
+        "fail_rate": 0.4772727272727273
+      },
+      {
+        "decile": 7,
+        "eligible_unique": 10341,
+        "tested": 85,
+        "failed": 39,
+        "kept": 46,
+        "fail_rate": 0.4588235294117647
+      },
+      {
+        "decile": 8,
+        "eligible_unique": 9522,
+        "tested": 105,
+        "failed": 59,
+        "kept": 46,
+        "fail_rate": 0.5619047619047619
+      },
+      {
+        "decile": 9,
+        "eligible_unique": 12607,
+        "tested": 109,
+        "failed": 63,
+        "kept": 46,
+        "fail_rate": 0.5779816513761468
+      },
+      {
+        "decile": 10,
+        "eligible_unique": 9859,
+        "tested": 83,
+        "failed": 37,
+        "kept": 46,
+        "fail_rate": 0.4457831325301205
+      }
+    ]
+  },
+  "secondary_arithmetic": {
+    "total": 534051,
+    "short_lt_256": 293692,
+    "outside_holdout_length_range": 1603,
+    "dup_document_id": 0,
+    "dup_exact_tokens": 142338,
+    "dup_selected_window": 198,
+    "eligible": 96220
+  },
+  "final_members_per_set": 359,
+  "disjoint_pilot_per_class": 100
+}

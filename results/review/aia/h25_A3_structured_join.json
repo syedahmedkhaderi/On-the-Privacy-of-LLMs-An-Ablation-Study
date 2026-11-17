@@ -1,0 +1,8 @@
+{
+  "n_profiles": 525,
+  "n_personalities": 40,
+  "verified_profile_model_pairs": 1575,
+  "source_sha256": "3c3b34f979afa73e6dec6b56ac84edd9eb8f0d93c24ed7b34bbbab005c476861",
+  "streamed_baseline_files": 16,
+  "baseline_stored_replays": 1050
+}

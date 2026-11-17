@@ -1,0 +1,3 @@
+model,layer,comparison,metric,n,published_lo,published_hi,iid_source,zero_change,point,original_iid_lo,original_iid_hi,cluster_lo,cluster_hi,n_personalities,design_effect
+llama,V31,structured education,top1,75,0.0133333333333333,0.1333333333333333,published,excludes to includes,0.06666666666666667,0.013333333333333334,0.13333333333333333,0.0,0.14864864864864866,35,1.6617310389199382
+qwen,V31,structured education,top1,75,0.0133333333333333,0.1333333333333333,published,excludes to includes,0.06666666666666667,0.013333333333333334,0.13333333333333333,0.0,0.14864864864864866,35,1.6292774707393827
